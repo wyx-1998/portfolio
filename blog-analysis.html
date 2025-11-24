@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>可复用的团队经验沉淀 - AI产品经理作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AI.PM</a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="philosophy.html">产品理念</a>
+                <a href="index.html#work">落地案例</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="section">
+        <div class="container">
+            <div class="markdown-content">
+                <h1>可复用的团队经验沉淀：从隐性经验到显性 Skill</h1>
+
+                <blockquote>
+                    <strong>背景</strong>：上周接了一个70多页招标文件的需求项目。虽然做过多次，但每次都像从零开始。这次我尝试将分析套路“教”给AI，结果不仅教会了AI，更理顺了自己的思维。
+                </blockquote>
+
+                <h2>1. 痛点：招标文件、法规与重复劳动</h2>
+                <p>做政企项目（特别是安全生产、环保领域）的产品经理，常被三件事消耗精力：</p>
+                <ul>
+                    <li><strong>招标文件冗长</strong>：动辄上百页，真正相关的可能仅几页，但必须全文扫读。</li>
+                    <li><strong>法规细节繁琐</strong>：设计台账需查分类标准，设计流程需查时限要求。不熟悉法规只能“瞎猜”。</li>
+                    <li><strong>重复造轮子</strong>：每个项目都要从零梳理、查资料。团队新人更是需要手把手教。</li>
+                </ul>
+                <p>据统计，约 <strong>40%</strong> 的时间耗费在查资料和整理需求上，挤占了真正的思考时间。</p>
+
+                <h2>2. 破局：用 Skill 固化经验</h2>
+                <p>尝试过 ChatGPT 和普通插件，要么需要反复通过 Prompt 设定背景，要么不够专业。最终发现 <strong>dia 浏览器的 Skill</strong> 功能可以解决痛点：</p>
+                <ul>
+                    <li><strong>一次设定，永久复用</strong>：教 AI 记住工作套路，不用反复解释。</li>
+                    <li><strong>场景化调用</strong>：浏览器内直接划选文字分析，支持联网查最新法规。</li>
+                    <li><strong>团队传承</strong>：Skill 提示词即文件，可版本管理，新人直接复用。</li>
+                </ul>
+
+                <h2>3. 演进：三版提示词的打磨之路</h2>
+                <p>这是最核心的沉淀——如何从模糊想法到可用 Skill 的迭代过程。</p>
+
+                <div class="timeline-steps" style="margin: 40px 0;">
+                    <div class="timeline-step">
+                        <div class="timeline-icon"><i class="ri-close-circle-line"></i></div>
+                        <h4>第一版：贪大求全</h4>
+                        <p>试图分析全文，结果泛泛而谈，无法聚焦。</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-icon"><i class="ri-indeterminate-circle-line"></i></div>
+                        <h4>第二版：缩小范围</h4>
+                        <p>列出法规但无细节，需二次加工才能用。</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-icon"><i class="ri-checkbox-circle-line"></i></div>
+                        <h4>第三版：明确格式</h4>
+                        <p>区分台账/流程，输出字段级清单，直接可用。</p>
+                    </div>
+                </div>
+
+                <h3>第三版的核心逻辑（成功秘诀）</h3>
+                <p><strong>我的指令</strong>：“判断是<strong>台账</strong>还是<strong>流程</strong>。如果是台账，依据法规列出<strong>字段清单</strong>；如果是流程，列出<strong>法定节点</strong>。”
+                </p>
+                <p><strong>AI 输出示例</strong>：</p>
+                <pre><code>【功能名称】: 危险源台账
+【法规依据】: 《安全生产法》第41条第2款
+【字段清单】:
+1. 风险点名称 (文本, 必填)
+2. 风险等级 (下拉, 必填: 重大/较大/一般/低, 依据GB/T 13861)
+...</code></pre>
+
+                <figure style="margin: 30px 0; text-align: center;">
+                    <img src="assets/c97f4649986c74cc9347c8001db0e98e.png" alt="AI Skill 实操分析结果"
+                        style="width: 100%; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                    <figcaption style="color: var(--text-secondary); margin-top: 10px; font-size: 0.9rem;">图：AI Skill
+                        实际分析输出效果（实操截图）</figcaption>
+                </figure>
+
+                <h2>4. 方法论沉淀：三步走</h2>
+                <div class="grid grid-3" style="margin: 30px 0;">
+                    <div class="card">
+                        <h3>Step 1: 定义 Skill</h3>
+                        <p>将经验固化为结构化提示词：<br>1. 角色定义<br>2. 工作流（判断类型->找法规->定格式）<br>3. 输出要求</p>
+                    </div>
+                    <div class="card">
+                        <h3>Step 2: 激活与测试</h3>
+                        <p>在浏览器中一键调用。输入需求片段，AI 联网搜索法规，按标准格式输出方案。</p>
+                    </div>
+                    <div class="card">
+                        <h3>Step 3: 转化与复用</h3>
+                        <p>输出直接用于 Axure/PRD。团队共享 Skill，统一分析标准，新人快速上手。</p>
+                    </div>
+                </div>
+
+                <h2>5. 思维跃迁：从“翻译机”到“架构师”</h2>
+                <p>工具提效只是表象，深层是思维模式的转变：</p>
+                <ul>
+                    <li><strong>从“执行者”到“设计者”</strong>：不再被动翻译需求，而是设计让 AI 执行的系统。</li>
+                    <li><strong>从“凭经验”到“方法论”</strong>：将脑海中的隐性经验（如“台账/流程二分法”）显性化为可复用的 Skill。</li>
+                </ul>
+
+                <h2>结语</h2>
+                <p>当你面对重复性工作时，请自问：<strong>“这套套路能不能提炼成框架？能不能教给 AI？”</strong></p>
+                <p>这个过程，就是将个人经验转化为团队资产的过程。重复劳动交给 AI，创造性思考留给自己。</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

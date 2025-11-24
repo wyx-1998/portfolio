@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>证照真伪验证 - AI 产品经理作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AI.PM</a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="philosophy.html">产品理念</a>
+                <a href="case-study.html">落地案例</a>
+                <a href="blog-analysis.html">深度洞察</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="section" style="padding-top: 120px; padding-bottom: 60px; text-align: center;">
+            <div class="container">
+                <div class="fade-in">
+                    <div
+                        style="width: 80px; height: 80px; background: linear-gradient(135deg, #00f260 0%, #0575e6 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; box-shadow: 0 10px 30px rgba(5, 117, 230, 0.3);">
+                        <img src="assets/license-thumb.png" alt="Logo"
+                            style="width: 40px; height: 40px; filter: brightness(0) invert(1);">
+                    </div>
+                    <h1
+                        style="font-size: 3rem; margin-bottom: 20px; background: linear-gradient(to right, #fff, #a5b4fc); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">
+                        证照真伪验证工具</h1>
+                    <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 40px;">
+                        基于 Playwright 的自动化验证方案，让特种作业证照审核效率提升 10 倍。
+                    </p>
+                    <div style="display: flex; gap: 15px; justify-content: center;">
+                        <span class="badge">Python</span>
+                        <span class="badge">Playwright</span>
+                        <span class="badge">Automation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="fade-in" style="max-width: 900px; margin: 0 auto;">
+
+                    <!-- Problem & Solution -->
+                    <div class="grid grid-2" style="margin-bottom: 60px; gap: 40px;">
+                        <div class="card"
+                            style="background: rgba(255, 59, 48, 0.05); border-color: rgba(255, 59, 48, 0.2);">
+                            <h3 style="color: #ff453a; margin-bottom: 15px;">❌ 痛点：人工审核低效</h3>
+                            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+                                传统方式需要人工登录官方平台，逐一输入身份证号和姓名。面对大量证照时，不仅耗时巨大，还容易因疲劳导致输入错误，存在合规风险。
+                            </p>
+                        </div>
+                        <div class="card"
+                            style="background: rgba(48, 209, 88, 0.05); border-color: rgba(48, 209, 88, 0.2);">
+                            <h3 style="color: #30d158; margin-bottom: 15px;">✅ 方案：自动化验证</h3>
+                            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+                                集成先进的 OCR 技术（识别率 85%+），支持智能重试与反爬虫策略。一键批量查询，自动导出 JSON/CSV 详细报告，包含查询截图与验证码记录。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Core Features -->
+                    <h2 style="text-align: center; margin-bottom: 40px;">核心功能特性</h2>
+                    <div class="grid grid-3" style="margin-bottom: 60px;">
+                        <div class="card" style="text-align: center; padding: 30px 20px;">
+                            <div style="font-size: 2rem; margin-bottom: 15px;">🤖</div>
+                            <h4 style="margin-bottom: 10px;">智能 OCR 识别</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">多模型组合识别验证码，失败自动刷新重试。</p>
+                        </div>
+                        <div class="card" style="text-align: center; padding: 30px 20px;">
+                            <div style="font-size: 2rem; margin-bottom: 15px;">🛡️</div>
+                            <h4 style="margin-bottom: 10px;">反反爬虫策略</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">模拟真实用户行为，随机延时，避免 IP 封禁。</p>
+                        </div>
+                        <div class="card" style="text-align: center; padding: 30px 20px;">
+                            <div style="font-size: 2rem; margin-bottom: 15px;">📊</div>
+                            <h4 style="margin-bottom: 10px;">实时统计监控</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">实时显示查询成功率、耗时等关键指标。</p>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <div class="card"
+                        style="text-align: center; padding: 50px; background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);">
+                        <h2 style="margin-bottom: 15px;">准备好提升效率了吗？</h2>
+                        <p style="color: var(--text-secondary); margin-bottom: 30px;">访问 GitHub 仓库获取源码，开始您的自动化之旅。</p>
+                        <a href="https://github.com/wyx-1998/playwright_yingjiguanlibu" target="_blank"
+                            class="btn btn-primary" style="padding: 12px 30px; font-size: 1.1rem;">
+                            <span style="margin-right: 8px;">GitHub</span> 获取项目源码 &rarr;
+                        </a>
+                        <div style="margin-top: 20px;">
+                            <a href="index.html#work" class="btn btn-outline"
+                                style="padding: 8px 20px; font-size: 0.9rem;">返回作品集</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

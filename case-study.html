@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>落地案例：安全培训系统 - AI产品经理作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AI.PM</a>
+            <div class="nav-actions">
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="philosophy.html">产品理念</a>
+                    <a href="index.html#work" class="active">落地案例</a>
+                </div>
+                <div class="view-toggle">
+                    <button class="active" onclick="toggleView('visual')">
+                        <i class="ri-layout-masonry-line"></i> 图文模式
+                    </button>
+                    <button onclick="toggleView('text')">
+                        <i class="ri-file-text-line"></i> 纯文章模式
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="section">
+        <div class="container">
+            <div class="markdown-content fade-in">
+
+
+                <!-- Visual Mode Container -->
+                <div id="visual-mode" class="visual-mode">
+                    <!-- Hero -->
+                    <div class="visual-hero">
+                        <i class="ri-shield-flash-line visual-hero-icon"></i>
+                        <h1 style="font-size: 3rem; margin-bottom: 20px;">安全培训试卷生成系统</h1>
+                        <p style="font-size: 1.2rem; color: var(--text-secondary);">AI 产品设计实战：从理论到落地的全过程解析</p>
+                    </div>
+
+                    <!-- Section 1: Design Philosophy Shift -->
+                    <div class="visual-section">
+                        <h2>设计理念根本差异</h2>
+                        <div class="comparison-grid">
+                            <div class="comparison-card old">
+                                <h3><i class="ri-layout-grid-line"></i> 传统软件</h3>
+                                <p style="color: var(--text-secondary); margin-bottom: 20px;">设计功能框架</p>
+                                <ul>
+                                    <li><i class="ri-checkbox-circle-line"></i> 关注功能逻辑完整性</li>
+                                    <li><i class="ri-checkbox-circle-line"></i> 流程固定可预期</li>
+                                    <li><i class="ri-checkbox-circle-line"></i> 仅负责功能实现</li>
+                                </ul>
+                            </div>
+                            <div class="comparison-card new">
+                                <h3><i class="ri-brain-line"></i> AI 产品</h3>
+                                <p style="color: var(--text-secondary); margin-bottom: 20px;">设计智能结果</p>
+                                <ul>
+                                    <li><i class="ri-question-line"></i> 关注结果满足真实需求</li>
+                                    <li><i class="ri-question-line"></i> 持续优化与学习</li>
+                                    <li><i class="ri-question-line"></i> 对内容质量负责</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: 4-Step Design Process -->
+                    <div class="visual-section">
+                        <h2>设计思路：四个关键步骤</h2>
+                        <div class="timeline-steps">
+                            <div class="timeline-step">
+                                <div class="timeline-icon"><i class="ri-input-method-line"></i></div>
+                                <h4>1. 明确输入</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary);">分层处理信息：<br>重要(私有) / 辅助 / 通用
+                                </p>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="timeline-icon"><i class="ri-user-search-line"></i></div>
+                                <h4>2. 理解意图</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary);">构建用户画像：<br>管理层 / 技术员 / 工人
+                                </p>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="timeline-icon"><i class="ri-database-2-line"></i></div>
+                                <h4>3. 知识检索</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary);">分级筛选内容：<br>生命攸关 / 安全关键 / 合规
+                                </p>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="timeline-icon"><i class="ri-file-list-line"></i></div>
+                                <h4>4. 生成策略</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary);">两步走策略：<br>先生成大纲 -> 再生成题目
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: MVP Architecture -->
+                    <div class="visual-section">
+                        <h2>MVP 技术架构</h2>
+                        <div class="grid grid-3" style="gap: 30px;">
+                            <div class="feature-card">
+                                <i class="ri-chat-settings-line"></i>
+                                <h3>提示词工程</h3>
+                                <p>构建结构化模板：角色-任务-格式-约束，确保输出稳定。</p>
+                            </div>
+                            <div class="feature-card">
+                                <i class="ri-flow-chart"></i>
+                                <h3>工作流设计</h3>
+                                <p>关键节点人工介入，确保敏感信息安全与最终质量。</p>
+                            </div>
+                            <div class="feature-card">
+                                <i class="ri-rocket-line"></i>
+                                <h3>快速原型</h3>
+                                <p>基于 Dify 低代码平台，快速集成 AI 能力进行验证。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 4: Evaluation -->
+                    <div class="visual-section">
+                        <h2>系统性测评机制</h2>
+                        <div class="grid grid-3" style="gap: 30px;">
+                            <div class="feature-card" style="text-align: center; align-items: center;">
+                                <div style="font-size: 2rem; color: var(--accent-color); font-weight: bold;">99%</div>
+                                <p style="margin-top: 10px;">意图理解准确率</p>
+                            </div>
+                            <div class="feature-card" style="text-align: center; align-items: center;">
+                                <div style="font-size: 2rem; color: var(--accent-color); font-weight: bold;">90%</div>
+                                <p style="margin-top: 10px;">知识检索覆盖率</p>
+                            </div>
+                            <div class="feature-card" style="text-align: center; align-items: center;">
+                                <div style="font-size: 2rem; color: var(--accent-color); font-weight: bold;">Top</div>
+                                <p style="margin-top: 10px;">专家人工评测认可</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Mode Container -->
+                <div id="text-mode" class="text-mode" style="display: none;">
+                    <h1>AI产品设计实战案例：安全培训试卷生成系统</h1>
+
+                    <h2>为什么要写这个案例？</h2>
+                    <p>前面写了《AI赋能产品设计的转型思维：从确定性到探索性》的理论文档，提到了AI产品经理需要具备四个核心能力：AI认知能力、业务理解能力、原型构建能力和评估优化能力。理论有了，但具体怎么用呢？
+                    </p>
+                    <p>说到这个安全培训试卷生成系统，其实就是我们专门搭建的一个"实验室"，用来验证前面提到的那些设计理念到底靠不靠谱。为什么选这个场景呢？说实话，这个痛点太普遍了——你看，传统的人工出题，一套卷子要折腾好几个小时，而且质量还不稳定；换成AI来做吧，又担心它"胡说八道"，特别是涉及安全规范这种容不得半点马虎的内容。
+                    </p>
+                    <p>所以我们就想，能不能通过这个具体的案例，把那四个核心能力的作用机制给"解剖"出来？从最开始的需求梳理，到后来的技术选型，再到原型测试和效果调优，每一步都对应着不同的能力要求。通过这样一个完整的设计过程，你就能很直观地看到，这些能力在实际工作中是怎么发挥作用的了。
+                    </p>
+
+                    <h2>传统软件 vs AI产品：设计理念的根本差异</h2>
+                    <p>在设计这个演示系统时，最大的感受就是AI产品和传统软件的设计思路完全不一样：</p>
+
+                    <div class="grid grid-2" style="margin: 30px 0;">
+                        <div class="card">
+                            <h3>传统软件</h3>
+                            <p><strong>设计功能框架</strong></p>
+                            <ul>
+                                <li>用户说"我要一个出题系统"，我们就设计题库管理、组卷规则、导出功能等模块</li>
+                                <li>关注的是功能逻辑是否完整，操作流程是否合理</li>
+                                <li>产品经理负责功能设计，内容质量由专门的内容团队负责</li>
+                                <li>功能一旦开发完成，表现相对固定和可预期</li>
+                            </ul>
+                        </div>
+                        <div class="card" style="border-color: var(--accent-blue);">
+                            <h3>AI产品</h3>
+                            <p><strong>设计智能结果</strong></p>
+                            <ul>
+                                <li>用户说"我要一个出题系统"，我们要思考的是如何让AI生成"高质量试卷"</li>
+                                <li>关注的是最终输出结果是否满足用户真实需求</li>
+                                <li>产品经理要对内容质量和智能化效果负责</li>
+                                <li>系统需要根据使用反馈持续优化和学习</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h2>设计思路：四个关键步骤</h2>
+
+                    <h3>第一步：把模糊需求变成明确输入</h3>
+                    <p>系统架构的核心设计思路是：如何区分不同类型的信息，并为每种类型设计最合适的处理策略？</p>
+                    <p>基于对AI能力边界的深入分析，我们将所有信息分为三个层次：</p>
+                    <ul>
+                        <li><strong>重要数据</strong>：个性化程度高，无法通过通用知识推理获得，必须依赖企业私有知识库检索。比如"电工岗位"需要匹配该企业的具体电工安全规程。</li>
+                        <li><strong>辅助数据</strong>：通用推理可以获得基本质量的结果，但通过知识库检索能显著提升质量。比如"培训目标"和"培训场景"。</li>
+                        <li><strong>非重要数据</strong>：AI的通用推理能力已经足够处理，知识库检索的效果可能不如通用推理。比如"考试时长"主要影响题目数量分配，这是AI擅长的逻辑推理。</li>
+                    </ul>
+
+                    <h3>第二步：让AI理解用户真正想要什么</h3>
+                    <p>拿到用户的四个关键信息后，系统要做的不是简单地把这些信息传给AI，而是要让AI真正理解用户的深层需求。我们分析用户画像：</p>
+                    <ul>
+                        <li><strong>管理层</strong>：关注全面性和深度。</li>
+                        <li><strong>技术人员</strong>：偏好实用性强的内容，理论和实践并重。</li>
+                        <li><strong>操作工人</strong>：更喜欢直观易懂的内容，重实践轻理论。</li>
+                    </ul>
+                    <p>系统输出的分析结果示例：</p>
+                    <pre><code>{
+      "用户画像": {
+        "学历水平": "专科到本科",
+        "理解能力": "较强",
+        "注意力时长": "60分钟",
+        "学习偏好": "偏重实际应用"
+      },
+      "考试设计": {
+        "题目总数": 42,
+        "难度分布": {"基础": "35%", "中等": "45%", "困难": "20%"}
+      }
+    }</code></pre>
+
+                    <h3>第三步：从知识库中挑选合适的内容</h3>
+                    <p>我们把知识点分成三个等级：</p>
+                    <ul>
+                        <li><strong>A级-生命攸关</strong>：直接关系生命安全的核心知识，必须100%覆盖。</li>
+                        <li><strong>B级-安全关键</strong>：重要的安全管理和技术要求。</li>
+                        <li><strong>C级-合规要求</strong>：法规合规和基础管理要求。</li>
+                    </ul>
+                    <p><strong>筛选过程</strong>：1. 岗位匹配 -> 2. 重要性筛选 -> 3. 认知水平匹配。</p>
+
+                    <h3>第四步：先设计大纲，再生成题目</h3>
+                    <p>直接让AI生成完整试卷，效果往往不好。我们采用了"两步走"的策略：</p>
+                    <ol>
+                        <li><strong>生成考试大纲</strong>：明确各个知识点的题目数量、题型分布、难度等级和时间分配。</li>
+                        <li><strong>按大纲生成题目</strong>：有了大纲这个"施工图"，AI就知道要生成什么样的题目。</li>
+                    </ol>
+
+                    <h2>技术可行性验证：从想法到原型</h2>
+                    <p>我们设计了一个三层架构的MVP：</p>
+                    <ol>
+                        <li><strong>提示词工程与核心AI能力</strong>：构建结构化的提示词模板（角色-任务-格式-约束）。</li>
+                        <li><strong>工作流设计与人工介入点</strong>：在关键节点设置人工介入机制，如最终审核和敏感信息检查。</li>
+                        <li><strong>快速原型搭建</strong>：基于Dify低代码平台快速集成AI能力。</li>
+                    </ol>
+
+                    <div style="margin: 30px 0; text-align: center;">
+                        <a href="http://129.211.26.59:20002/" target="_blank" class="btn btn-primary"
+                            style="font-size: 0.9rem; padding: 8px 20px;">👉 在线体验 Demo</a>
+                    </div>
+
+                    <h2>建立系统性测评机制</h2>
+                    <p>我们建立了一套完整的测评机制，包括：</p>
+                    <ul>
+                        <li><strong>意图理解能力测评</strong>：大规模意图判断测试（准确率≥99%）。</li>
+                        <li><strong>知识检索能力测评</strong>：检索相关性验证（岗位覆盖率≥90%）。</li>
+                        <li><strong>内容生成质量测评</strong>：AI自动化评测 + 专家人工评测。</li>
+                    </ul>
+
+                    <h2>回头看这个项目</h2>
+                    <p>做完这个安全培训试卷生成系统，我们对AI产品设计有了一些新的认识：</p>
+                    <ul>
+                        <li><strong>AI产品设计的本质</strong>：不是简单地用AI替代传统功能，而是要重新思考业务流程，找到AI能够创造独特价值的切入点。</li>
+                        <li><strong>设计思路的转变</strong>：从传统软件的"功能设计"转向AI产品的"智能结果设计"。</li>
+                        <li><strong>能力建设的路径</strong>：四个核心能力不是孤立的，而是相互支撑的有机整体。AI认知能力是基础，业务理解能力是关键，原型构建能力是手段，评估优化能力是保障。
+                        </li>
+                    </ul>
+                </div>
+
+                <script>
+                    function toggleView(mode) {
+                        const visualMode = document.getElementById('visual-mode');
+                        const textMode = document.getElementById('text-mode');
+                        const buttons = document.querySelectorAll('.view-toggle button');
+
+                        if (mode === 'text') {
+                            visualMode.style.display = 'none';
+                            textMode.style.display = 'block';
+                            buttons[0].classList.remove('active');
+                            buttons[1].classList.add('active');
+                        } else {
+                            visualMode.style.display = 'block';
+                            textMode.style.display = 'none';
+                            buttons[0].classList.add('active');
+                            buttons[1].classList.remove('active');
+                        }
+                    }
+                </script>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="http://129.211.26.59:20002/" target="_blank" class="fab-btn">
+        <i class="ri-play-circle-line"></i> 试运行产品
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
