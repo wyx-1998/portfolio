@@ -58,6 +58,12 @@ portfolio/
 - `thumbs/`: 首页卡片封面、工具封面、视频封面
 - `projects/`: 主项目说明图
 - `albums/`: 完整画册内容
+- `albums-web/`: 面向网页展示的压缩版画册资源
 - `gallery/`: 多图系列作品
 - `articles/`: 文章内配图
 - `social/`: 二维码等社交资源
+
+## 画册说明
+
+- `assets/images/albums/` 保留本地原始大图，不纳入 Git 仓库
+- `assets/images/albums-web/` 存放用于网页展示和 GitHub 上传的压缩版图片

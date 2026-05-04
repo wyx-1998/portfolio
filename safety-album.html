@@ -196,7 +196,10 @@
             }
         ];
 
-        const assetPath = (folder, file) => `assets/images/albums/${encodeURIComponent(folder)}/${encodeURIComponent(file)}`;
+        const assetPath = (folder, file) => {
+            const jpgName = `${file.replace(/\.[^.]+$/, '')}.jpg`;
+            return `assets/images/albums-web/${encodeURIComponent(folder)}/${encodeURIComponent(jpgName)}`;
+        };
 
         const pad = value => String(value).padStart(2, '0');
 
