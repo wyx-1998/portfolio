@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简历 - 汪雨星 | AI产品经理</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        .resume-header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .resume-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            color: var(--text-secondary);
+            font-family: 'Fira Code', monospace;
+            font-size: 0.9rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .tag-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .skill-tag {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: var(--accent-blue);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .resume-section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .experience-item {
+            margin-bottom: 40px;
+            position: relative;
+            padding-left: 20px;
+            border-left: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .company-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .job-title {
+            color: var(--accent-purple);
+            font-weight: 600;
+        }
+
+        .duration {
+            font-family: 'Fira Code', monospace;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .responsibility {
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        .achievements ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .achievements li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .achievements li::before {
+            content: '▹';
+            position: absolute;
+            left: 0;
+            color: var(--accent-blue);
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 10px;
+        }
+
+        .project-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .project-tag {
+            font-size: 0.8rem;
+            background: var(--accent-purple);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            opacity: 0.8;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category h4 {
+            color: var(--accent-blue);
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 5px;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .experience-header {
+                flex-direction: column;
+                gap: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AI.PM</a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="philosophy.html">产品理念</a>
+                <a href="index.html#portfolio">作品集</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="section">
+        <div class="container fade-in">
+
+            <!-- Header -->
+            <div class="resume-header">
+                <h1>汪雨星 <span style="font-size: 1.2rem; color: var(--text-secondary); font-weight: normal;">|
+                        AI产品经理</span></h1>
+                <div class="contact-info">
+                    <div class="contact-item"><i class="ri-smartphone-line"></i> 17858262826</div>
+                    <div class="contact-item"><i class="ri-mail-line"></i> wyx.8888@foxmail.com</div>
+                </div>
+                <div class="tag-container">
+                    <span class="skill-tag">AI产品设计</span>
+                    <span class="skill-tag">大模型应用</span>
+                    <span class="skill-tag">工业AI</span>
+                    <span class="skill-tag">B端产品</span>
+                    <span class="skill-tag">Python数据分析</span>
+                    <span class="skill-tag">跨部门协作</span>
+                </div>
+            </div>
+
+            <div class="grid grid-2" style="gap: 40px; align-items: start;">
+
+                <!-- Left Column: Experience & Projects -->
+                <div style="grid-column: span 2;">
+
+                    <!-- Core Competencies -->
+                    <div class="resume-section">
+                        <h2 class="section-title"><i class="ri-rocket-2-line"></i> 核心竞争力</h2>
+                        <div class="grid grid-3">
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-blue); margin-bottom: 10px;">AI产品实战</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                                    5年经验，主导工业、医疗、教育多领域AI产品从0到1构建。</p>
+                            </div>
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-purple); margin-bottom: 10px;">技术落地能力</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                                    科班出身,熟练运用Python、LLM、Coze等将技术转化为业务价值。</p>
+                            </div>
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-blue); margin-bottom: 10px;">跨行业洞察</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">深耕三大领域，具备快速理解复杂业务场景和AI落地能力。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Work Experience -->
+                    <div class="resume-section">
+                        <h2 class="section-title"><i class="ri-briefcase-line"></i> 工作经历</h2>
+
+                        <div class="experience-item">
+                            <div class="experience-header">
+                                <div>
+                                    <span class="company-name">信云智联科技有限公司</span>
+                                    <span style="margin: 0 10px; color: var(--text-secondary);">|</span>
+                                    <span class="job-title">AI产品经理</span>
+                                </div>
+                                <span class="duration">2022.03 - 至今</span>
+                            </div>
+                            <p class="responsibility">负责工业AI产品的需求分析、产品设计和项目管理，深入生产一线挖掘AI应用场景。</p>
+                            <div class="achievements">
+                                <ul>
+                                    <li><strong>AI预警系统落地</strong>：推广安全生产管理系统至全集团（一级央企），预热器结皮AI预警系统落地2家水泥企业，联合发布核心期刊论文。
+                                    </li>
+                                    <li><strong>大模型Agent平台</strong>：构建AI智能体应用平台，包含数据查询助手、OCR证照识别、无票作业监控等模块。</li>
+                                    <li><strong>数据驱动决策</strong>：运用Python处理海量热成像和时序数据，支撑AI产品迭代和业务决策。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="experience-item">
+                            <div class="experience-header">
+                                <div>
+                                    <span class="company-name">杭州华卓信息科技有限公司</span>
+                                    <span style="margin: 0 10px; color: var(--text-secondary);">|</span>
+                                    <span class="job-title">医疗AI产品经理</span>
+                                </div>
+                                <span class="duration">2021.08 - 2022.03</span>
+                            </div>
+                            <p class="responsibility">互联网医院平台产品第一负责人，负责产品规划、功能设计和跨部门协调。</p>
+                            <div class="achievements">
+                                <ul>
+                                    <li><strong>资质突破</strong>：助力博鳌国际医院获得海南省互联网医院运营资质，实现合规化运营。</li>
+                                    <li><strong>多端产品体系</strong>：完成医生端、患者端、管理端三端产品设计和上线。</li>
+                                    <li><strong>AI优化应用</strong>：核酸检测预约系统通过算法优化，取消预约率降低15%，提升体验。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="experience-item">
+                            <div class="experience-header">
+                                <div>
+                                    <span class="company-name">阿里云天池</span>
+                                    <span style="margin: 0 10px; color: var(--text-secondary);">|</span>
+                                    <span class="job-title">AI教育产品助理</span>
+                                </div>
+                                <span class="duration">2020.08 - 2021.08</span>
+                            </div>
+                            <p class="responsibility">负责AI教育产品的用户调研、需求分析和产品迭代。</p>
+                            <div class="achievements">
+                                <ul>
+                                    <li><strong>规模化服务</strong>：调研100+教师，平台服务全国100+高校，覆盖师生10万+。</li>
+                                    <li><strong>商业化突破</strong>：超额60%完成商业化指标，月新增注册教师增长率超预期。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Key Projects -->
+                    <div class="resume-section">
+                        <h2 class="section-title"><i class="ri-folder-open-line"></i> 核心AI项目</h2>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <span class="project-title">智能安全生产管理系统</span>
+                                <span class="project-tag">年收益2.5亿+</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 15px;">
+                                <strong>背景：</strong> 工业安全生产数字化转型，解决传统管理效率低、风险识别不及时痛点。
+                            </p>
+                            <div class="achievements">
+                                <ul>
+                                    <li><strong>AI应用</strong>：视频AI监控+作业票系统实现无票作业自动识别；构建安全法规知识库。</li>
+                                    <li><strong>贡献</strong>：从0-1主导能量隔离模块设计；协调算法工程团队完成模型部署；配合业务迭代核心模块。</li>
+                                    <li><strong>成果</strong>：中建材集团一把手工程，推广至600+工厂，降低事故率，累计收益2.5亿+。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <span class="project-title">大模型Agent应用平台</span>
+                                <span class="project-tag">效率提升50%</span>
+                            </div>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 15px;">
+                                <strong>背景：</strong> 工业场景重复性工作多，利用大模型和Agent技术提升数字化水平。
+                            </p>
+                            <div class="achievements">
+                                <ul>
+                                    <li><strong>AI应用</strong>：基于GPT/Claude构建智能应用；结合OCR/CV实现证照识别；Coze/Dify工作流自动化；Python+MCP深度集成。
+                                    </li>
+                                    <li><strong>贡献</strong>：设计汇报助手、证照识别等应用；搭建自动化脚本；封装MCP接口。</li>
+                                    <li><strong>成果</strong>：汇报助手提升数据处理效率50%；无票作业自动识别降低风险；AI+MCP具备示范价值。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <span class="project-title">天池AI实训平台</span>
+                                <span class="project-tag">覆盖10万+师生</span>
+                            </div>
+                            <div class="achievements">
+                                <ul>
+                                    <li><strong>贡献</strong>：深入100+高校调研；制定运营策略；基于反馈优化23个功能模块。</li>
+                                    <li><strong>成果</strong>：服务100+高校；举办多场培训竞赛；超额60%完成商业化指标。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills & Education -->
+                    <div class="grid grid-2" style="gap: 40px;">
+                        <div class="resume-section">
+                            <h2 class="section-title"><i class="ri-tools-line"></i> 核心技能</h2>
+                            <div class="skills-grid" style="grid-template-columns: 1fr;">
+                                <div class="skill-category">
+                                    <h4>AI产品技能</h4>
+                                    <ul class="skill-list">
+                                        <li>需求分析、产品设计、敏捷管理</li>
+                                        <li>A/B测试、数据分析</li>
+                                        <li>完整AI产品生命周期管理</li>
+                                    </ul>
+                                </div>
+                                <div class="skill-category">
+                                    <h4>AI技术栈</h4>
+                                    <ul class="skill-list">
+                                        <li>Python数据分析、SQL</li>
+                                        <li>GPT/Claude API、Prompt Engineering</li>
+                                        <li>Coze、Dify、MCP协议、RAG</li>
+                                        <li>Axure、Figma</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resume-section">
+                            <h2 class="section-title"><i class="ri-graduation-cap-line"></i> 教育背景</h2>
+                            <div class="card" style="padding: 20px;">
+                                <h3 style="font-size: 1.1rem; margin-bottom: 5px;">台州学院</h3>
+                                <p style="color: var(--accent-blue); margin-bottom: 5px;">计算机科学与技术 | 本科</p>
+                                <p
+                                    style="font-family: 'Fira Code', monospace; font-size: 0.9rem; color: var(--text-secondary);">
+                                    2016 - 2020</p>
+                                <p style="font-size: 0.9rem; margin-top: 10px;">专业成绩排名前10%，具备扎实计算机基础。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Personal Advantages -->
+                    <div class="resume-section">
+                        <h2 class="section-title"><i class="ri-lightbulb-flash-line"></i> 个人优势</h2>
+                        <div class="grid grid-2" style="gap: 20px;">
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-purple); margin-bottom: 10px;">快速学习</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                                    短时间内掌握复杂业务场景和AI技术，如快速理解水泥工艺机理并完成AI产品设计。</p>
+                            </div>
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-blue); margin-bottom: 10px;">业务理解</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                                    深入一线调研，快速洞察用户痛点和AI技术落地机会，具备敏锐的产品嗅觉。</p>
+                            </div>
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-blue); margin-bottom: 10px;">技术产品化</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                                    计算机专业背景+AI实战经验，能够评估AI技术方案可行性和商业化潜力。</p>
+                            </div>
+                            <div class="card" style="padding: 20px;">
+                                <h4 style="color: var(--accent-purple); margin-bottom: 10px;">跨部门协作</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                                    与算法、工程、运营、销售等多部门高效协作，推进AI项目成功落地。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 汪雨星 · AI 产品经理作品集</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

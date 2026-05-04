@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安全视觉画册合集 - AI产品经理作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AI.PM</a>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="philosophy.html">产品理念</a>
+                <a href="index.html#portfolio" class="active">作品集</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="section" id="album-top" style="padding-top: 140px;">
+        <div class="container">
+            <div class="tool-hero">
+                <span class="section-kicker">补充作品</span>
+                <h1 class="tool-hero__title">安全视觉画册合集</h1>
+                <p class="tool-hero__summary">
+                    这里集中展示不同方向的安全视觉内容，并按文件夹分类浏览。
+                    每一组对应一种表达方式，方便快速比较内容选题、风格延展与 AI 视觉落地能力。
+                </p>
+                <div class="tool-badges">
+                    <span class="badge">完整画册</span>
+                    <span class="badge">按文件夹分类</span>
+                    <span class="badge">安全内容</span>
+                    <span class="badge">AI 视觉表达</span>
+                </div>
+            </div>
+
+            <nav class="album-nav" id="albumNav" aria-label="画册导航"></nav>
+            <div id="albumSections"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 汪雨星 · AI 产品经理作品集</p>
+        </div>
+    </footer>
+
+    <script>
+        const albumCollections = [
+            {
+                id: 'album-japanese',
+                navLabel: '日系清新',
+                title: '安全指南 · 日系清新风格',
+                description: '更偏向普适传播与轻量科普，适合做成图文内容、培训海报或公众号视觉素材。',
+                folder: 'japanese',
+                files: [
+                    '吊装作业安全指南_日系清新风格.png',
+                    '临时用电安全指南_日系清新风格.png',
+                    '动土作业安全指南_日系清新风格.png',
+                    '能量隔离LOTO安全指南_日系清新风格.png',
+                    '受限空间作业安全指南_日系清新风格.png',
+                    '高处作业安全指南_日系清新风格.png',
+                    '动火作业安全指南_日系清新风格.png',
+                    '盲板抽堵安全指南_日系清新风格.png'
+                ]
+            },
+            {
+                id: 'album-dangerous',
+                navLabel: '克苏鲁作业',
+                title: '克苏鲁的危险作业',
+                description: '更强调危险感与戏剧张力，适合做强记忆点的安全传播内容，强化风险认知与视觉冲击。',
+                folder: 'dangerous-work',
+                files: [
+                    '工业热作业安全涂鸦中文版.png',
+                    '吊装作业安全涂鸦.png',
+                    '高处作业安全涂鸦.png',
+                    '动土作业安全涂鸦.png',
+                    '临时用电作业安全涂鸦.png',
+                    '断路作业安全涂鸦.png',
+                    '有限空间作业安全涂鸦.png',
+                    '盲板抽堵作业安全涂鸦.png'
+                ]
+            },
+            {
+                id: 'album-danger-posters',
+                navLabel: '八大危险作业',
+                title: '八大危险作业海报',
+                description: '围绕八大危险作业做成更专业、更直接的科普海报，适合独立传播与单张投放。',
+                folder: '八大危险作业海报',
+                files: [
+                    'Gemini_Generated_Image_sv9iw6sv9iw6sv9i.png',
+                    's-吊装作业安全专业科普海报（纯中文版）.png',
+                    's-动火作业安全专业科普海报.png',
+                    's-动土作业安全专业科普海报.png',
+                    's-断路作业安全专业科普海报.png',
+                    's-高空作业安全专业科普海报.png',
+                    's-焊接安全专业科普海报.png',
+                    's-临时用电作业安全专业科普海报.png',
+                    's-盲板抽堵作业安全专业科普海报.png',
+                    's-有限空间作业安全专业科普海报.png'
+                ]
+            },
+            {
+                id: 'album-standard-process',
+                navLabel: '标准流程',
+                title: '标准流程',
+                description: '把关键安全流程做成标准化视觉卡片，适合培训、宣导和执行提醒。',
+                folder: '标准流程',
+                files: [
+                    '个人防护装备（PPE）.png',
+                    '五点式安全的标准安全操作规程.png',
+                    '动火作业许可于执行标准流程.png',
+                    '受限空间进入流程.png',
+                    '紧急疏散和集合流程.png',
+                    '设备锁定:挂牌上锁标准流程.png'
+                ]
+            },
+            {
+                id: 'album-pixar',
+                navLabel: '皮克斯风格',
+                title: '皮克斯风格海报',
+                description: '更偏角色感与情绪表达，适合验证视觉风格延展与拟人化表达能力。',
+                folder: '皮克斯风格海报',
+                files: [
+                    '动火作业女性角色拆解艺术海报.png',
+                    '作业 1.png',
+                    '作业 2.png',
+                    '作业 3.png',
+                    '作业 4.png',
+                    '作业 5.png',
+                    '作业 6.png',
+                    '作业 7.png',
+                    '作业 8.png',
+                    'Gemini_Generated_Image_4bdg9d4bdg9d4bdg.png',
+                    'Gemini_Generated_Image_4kgp414kgp414kgp.png',
+                    'Gemini_Generated_Image_9fb8gk9fb8gk9fb8.png',
+                    'Gemini_Generated_Image_lrs2lalrs2lalrs2.png',
+                    'Gemini_Generated_Image_n20rwbn20rwbn20r.png',
+                    'Gemini_Generated_Image_qu1d1lqu1d1lqu1d.png',
+                    'Gemini_Generated_Image_r3io15r3io15r3io.png'
+                ]
+            },
+            {
+                id: 'album-accident-slides',
+                navLabel: '事故幻灯片',
+                title: '事故幻灯片',
+                description: '更接近演示文稿式的视觉编排，适合事故案例讲解与连续叙事场景。',
+                folder: '事故幻灯片',
+                files: [
+                    '事故幻灯片1.png',
+                    '事故幻灯片 2.png',
+                    '事故幻灯片 3.png',
+                    '事故幻灯片 4.png',
+                    'Gemini_Generated_Image_cgfzhocgfzhocgfz.png',
+                    'Gemini_Generated_Image_cnwobocnwobocnwo.png',
+                    'Gemini_Generated_Image_f64pglf64pglf64p.png',
+                    'Gemini_Generated_Image_fgklnnfgklnnfgkl.png',
+                    'Gemini_Generated_Image_hjur6whjur6whjur.png',
+                    'Gemini_Generated_Image_imlzvhimlzvhimlz.png',
+                    'Gemini_Generated_Image_njfnndnjfnndnjfn.png',
+                    'Gemini_Generated_Image_nz76qvnz76qvnz76.png',
+                    'Gemini_Generated_Image_v1lkhzv1lkhzv1lk.png',
+                    'Gemini_Generated_Image_vdqgcrvdqgcrvdqg.png'
+                ]
+            },
+            {
+                id: 'album-character-breakdown',
+                navLabel: '人物拆解',
+                title: '作业人物拆解',
+                description: '聚焦单个作业人物的视觉拆解与形象延展，更适合角色化表达和素材沉淀。',
+                folder: '作业人物拆解',
+                files: [
+                    'Gemini_Generated_Image_1z61tb1z61tb1z61.png',
+                    'Gemini_Generated_Image_49dqdy49dqdy49dq.png',
+                    'Gemini_Generated_Image_67jbls67jbls67jb.png',
+                    'Gemini_Generated_Image_898kie898kie898k.png',
+                    'Gemini_Generated_Image_8gwby68gwby68gwb.png',
+                    'Gemini_Generated_Image_dszxkbdszxkbdszx.png',
+                    'Gemini_Generated_Image_e7mvfue7mvfue7mv.png',
+                    'Gemini_Generated_Image_hjc79phjc79phjc7.png',
+                    'Gemini_Generated_Image_nkw2eknkw2eknkw2.png',
+                    'Gemini_Generated_Image_pg30yvpg30yvpg30.png',
+                    'Gemini_Generated_Image_prvenmprvenmprve.png',
+                    'Gemini_Generated_Image_qy0g2mqy0g2mqy0g.png',
+                    'Gemini_Generated_Image_tfreittfreittfre.png',
+                    'Gemini_Generated_Image_xkf0epxkf0epxkf0.png'
+                ]
+            }
+        ];
+
+        const assetPath = (folder, file) => `assets/images/albums/${encodeURIComponent(folder)}/${encodeURIComponent(file)}`;
+
+        const pad = value => String(value).padStart(2, '0');
+
+        const getCaption = (section, file, index) => {
+            const base = file.replace(/\.[^.]+$/, '');
+
+            if (section.id === 'album-japanese') {
+                return base.replace('_日系清新风格', '');
+            }
+
+            if (section.id === 'album-danger-posters') {
+                if (base.startsWith('Gemini_Generated_Image_')) {
+                    return `八大危险作业海报 ${pad(index + 1)}`;
+                }
+                return base.replace(/^s-/, '');
+            }
+
+            if (section.id === 'album-pixar') {
+                if (/^作业 \d+$/.test(base)) {
+                    return `作业场景 ${pad(base.replace('作业 ', ''))}`;
+                }
+                if (base.startsWith('Gemini_Generated_Image_')) {
+                    return `皮克斯风格延展 ${pad(index + 1)}`;
+                }
+                return base;
+            }
+
+            if (section.id === 'album-accident-slides') {
+                const match = base.match(/^事故幻灯片 ?(\d+)$/);
+                if (match) {
+                    return `事故幻灯片 ${pad(match[1])}`;
+                }
+                if (base.startsWith('Gemini_Generated_Image_')) {
+                    return `事故幻灯片延展 ${pad(index + 1)}`;
+                }
+            }
+
+            if (section.id === 'album-character-breakdown' && base.startsWith('Gemini_Generated_Image_')) {
+                return `作业人物拆解 ${pad(index + 1)}`;
+            }
+
+            return base;
+        };
+
+        const navRoot = document.getElementById('albumNav');
+        const sectionRoot = document.getElementById('albumSections');
+
+        navRoot.innerHTML = [
+            '<a href="#album-top" class="album-nav__link album-nav__link--top">顶部</a>',
+            ...albumCollections.map((section, index) => `
+                <a href="#${section.id}" class="album-nav__link${index === 0 ? ' active' : ''}" data-target="${section.id}">
+                    ${section.navLabel}
+                </a>
+            `)
+        ].join('');
+
+        sectionRoot.innerHTML = albumCollections.map(section => `
+            <section class="album-section" id="${section.id}">
+                <div class="album-section__head">
+                    <span class="section-kicker">文件夹分类</span>
+                    <h2>${section.title}</h2>
+                    <p>${section.description}</p>
+                    <div class="album-section__meta">共 ${section.files.length} 张</div>
+                </div>
+                <div class="album-stack">
+                    ${section.files.map((file, index) => {
+                        const caption = getCaption(section, file, index);
+                        const src = assetPath(section.folder, file);
+                        return `
+                            <figure class="album-poster card">
+                                <a class="album-poster__link" href="${src}" target="_blank" rel="noreferrer">
+                                    <img src="${src}" alt="${caption}" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>${caption}</figcaption>
+                            </figure>
+                        `;
+                    }).join('')}
+                </div>
+            </section>
+        `).join('');
+    </script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

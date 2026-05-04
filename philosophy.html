@@ -17,23 +17,26 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">AI.PM</a>
-            <div class="nav-actions">
-                <div class="nav-links">
-                    <a href="index.html">首页</a>
-                    <a href="philosophy.html" class="active">产品理念</a>
-                    <a href="index.html#work">落地案例</a>
-                </div>
-                <div class="view-toggle">
-                    <button class="active" onclick="toggleView('visual')">
-                        <i class="ri-layout-masonry-line"></i> 图文模式
-                    </button>
-                    <button onclick="toggleView('text')">
-                        <i class="ri-file-text-line"></i> 纯文章模式
-                    </button>
-                </div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="philosophy.html" class="active">产品理念</a>
+                <a href="index.html#portfolio">作品集</a>
             </div>
         </div>
     </nav>
+
+    <div class="view-toggle-container">
+        <div class="container">
+            <div class="view-toggle">
+                <button class="active" onclick="toggleView('visual')">
+                    <i class="ri-layout-masonry-line"></i> 图文模式
+                </button>
+                <button onclick="toggleView('text')">
+                    <i class="ri-file-text-line"></i> 纯文章模式
+                </button>
+            </div>
+        </div>
+    </div>
 
     <main class="section">
         <div class="container">
@@ -45,8 +48,8 @@
                     <!-- Hero -->
                     <div class="visual-hero">
                         <i class="ri-compass-3-line visual-hero-icon"></i>
-                        <h1 style="font-size: 3rem; margin-bottom: 20px;">从确定性到不确定性</h1>
-                        <p style="font-size: 1.2rem; color: var(--text-secondary);">AI 赋能的产品设计新思维</p>
+                        <h1 class="text-3xl mb-20">从确定性到不确定性</h1>
+                        <p class="text-xl text-secondary">AI 赋能的产品设计新思维</p>
                     </div>
 
                     <!-- Section 1: The Shift -->
@@ -55,16 +58,25 @@
                         <div class="comparison-grid">
                             <div class="comparison-card old">
                                 <h3><i class="ri-layout-grid-line"></i> 传统软件</h3>
-                                <p style="color: var(--text-secondary); margin-bottom: 20px;">高度确定性</p>
+                                <p class="text-secondary mb-20 text-sm"
+                                    style="text-transform: uppercase; letter-spacing: 1px;">
+                                    Deterministic</p>
                                 <ul>
                                     <li><i class="ri-checkbox-circle-line"></i> 需求明确可控</li>
                                     <li><i class="ri-checkbox-circle-line"></i> 规则逻辑固定</li>
                                     <li><i class="ri-checkbox-circle-line"></i> 流程按部就班</li>
                                 </ul>
                             </div>
+
+                            <div class="comparison-arrow">
+                                <i class="ri-arrow-right-double-line"></i>
+                            </div>
+
                             <div class="comparison-card new">
                                 <h3><i class="ri-brain-line"></i> 软件 + AI</h3>
-                                <p style="color: var(--text-secondary); margin-bottom: 20px;">不确定性 (黑盒)</p>
+                                <p class="text-blue mb-20 text-sm"
+                                    style="text-transform: uppercase; letter-spacing: 1px;">
+                                    Probabilistic</p>
                                 <ul>
                                     <li><i class="ri-question-line"></i> 决策难以界定</li>
                                     <li><i class="ri-question-line"></i> 结果非预期性</li>
@@ -77,23 +89,52 @@
                     <!-- Section 2: Delivery Change -->
                     <div class="visual-section">
                         <h2>交付逻辑转变</h2>
-                        <div class="card"
-                            style="text-align: center; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);">
-                            <img src="https://newimg.t5t6.com/qnotes-images/c6802af1-4da5-47d2-a211-ed5ff1911145.png"
-                                alt="交付逻辑"
-                                style="max-width: 100%; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
-                            <div style="display: flex; justify-content: center; gap: 60px; align-items: center;">
-                                <div>
-                                    <div style="font-size: 2rem; color: var(--text-secondary); margin-bottom: 10px;"><i
-                                            class="ri-file-text-line"></i></div>
-                                    <h4 style="color: var(--text-secondary);">文档 + 流程图</h4>
+                        <div class="delivery-layout">
+                            <div class="delivery-figure card">
+                                <div class="delivery-poster" aria-label="交付逻辑的变化">
+                                    <div class="delivery-poster__row">
+                                        <div class="delivery-poster__card">
+                                            <span>传统交付</span>
+                                            <strong>需求文档</strong>
+                                        </div>
+                                        <i class="ri-arrow-right-line"></i>
+                                        <div class="delivery-poster__card">
+                                            <span>研发理解</span>
+                                            <strong>推断结果</strong>
+                                        </div>
+                                    </div>
+                                    <div class="delivery-poster__divider"></div>
+                                    <div class="delivery-poster__row">
+                                        <div class="delivery-poster__card delivery-poster__card--accent">
+                                            <span>AI 交付</span>
+                                            <strong>Demo + 数据集</strong>
+                                        </div>
+                                        <i class="ri-arrow-right-line"></i>
+                                        <div class="delivery-poster__card delivery-poster__card--accent">
+                                            <span>业务验证</span>
+                                            <strong>直接看表现</strong>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div style="font-size: 1.5rem; color: var(--accent-color);"><i
-                                        class="ri-arrow-right-line"></i></div>
-                                <div>
-                                    <div style="font-size: 2rem; color: var(--accent-color); margin-bottom: 10px;"><i
-                                            class="ri-test-tube-line"></i></div>
-                                    <h4 style="color: var(--text-primary);">原型 + 数据集</h4>
+                                <p>AI 交付不再止于说明系统应该怎么工作，而是直接展示系统已经如何表现。</p>
+                            </div>
+                            <div class="delivery-shift">
+                                <div class="delivery-stage card">
+                                    <span class="delivery-label">过去</span>
+                                    <h3>文档 + 流程图</h3>
+                                    <p>需求说明、页面原型、流程设计是主要交付，团队依靠文档去推断最终效果。</p>
+                                </div>
+                                <div class="delivery-arrow">
+                                    <i class="ri-arrow-down-line"></i>
+                                </div>
+                                <div class="delivery-stage card delivery-stage--accent">
+                                    <span class="delivery-label">现在</span>
+                                    <h3>原型 + 数据集</h3>
+                                    <p>更强调 demo、测试样本和结果验证，让研发、业务和管理层直接看到 AI 的真实输出。</p>
+                                </div>
+                                <div class="delivery-note">
+                                    <strong>关键变化</strong>
+                                    <p>交付重点从“描述功能”转向“证明可行性”，产品经理要对结果质量负责，而不只是对流程负责。</p>
                                 </div>
                             </div>
                         </div>
@@ -102,7 +143,7 @@
                     <!-- Section 3: Core Capabilities -->
                     <div class="visual-section">
                         <h2>AI 产品经理核心能力</h2>
-                        <div class="grid grid-2" style="gap: 30px;">
+                        <div class="grid grid-2 gap-30">
                             <div class="feature-card">
                                 <i class="ri-lightbulb-flash-line"></i>
                                 <h3>建立 AI 认知</h3>
@@ -128,7 +169,7 @@
                 </div>
 
                 <!-- Text Mode Container -->
-                <div id="text-mode" class="text-mode">
+                <div id="text-mode" class="text-mode" style="display: none;">
                     <h1>从确定性到不确定性：AI赋能的产品设计新思维</h1>
 
                     <blockquote>
@@ -158,10 +199,33 @@
                         <li><strong>AI赋能交付</strong>：以演示原型（DEMO）和数据用例集为主，用以验证AI方案的可行性和效果。</li>
                     </ul>
 
-                    <div style="text-align: center; margin: 40px 0;">
-                        <img src="https://newimg.t5t6.com/qnotes-images/c6802af1-4da5-47d2-a211-ed5ff1911145.png"
-                            alt="交付逻辑的变化" style="max-width: 100%; border-radius: 8px;">
-                        <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 10px;">交付逻辑的变化</p>
+                    <div class="text-center mb-40 mt-40">
+                        <div class="delivery-poster" aria-label="交付逻辑的变化">
+                            <div class="delivery-poster__row">
+                                <div class="delivery-poster__card">
+                                    <span>传统交付</span>
+                                    <strong>需求文档</strong>
+                                </div>
+                                <i class="ri-arrow-right-line"></i>
+                                <div class="delivery-poster__card">
+                                    <span>研发理解</span>
+                                    <strong>推断结果</strong>
+                                </div>
+                            </div>
+                            <div class="delivery-poster__divider"></div>
+                            <div class="delivery-poster__row">
+                                <div class="delivery-poster__card delivery-poster__card--accent">
+                                    <span>AI 交付</span>
+                                    <strong>Demo + 数据集</strong>
+                                </div>
+                                <i class="ri-arrow-right-line"></i>
+                                <div class="delivery-poster__card delivery-poster__card--accent">
+                                    <span>业务验证</span>
+                                    <strong>直接看表现</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-secondary mt-10">交付逻辑的变化</p>
                     </div>
 
                     <p>这样可以让研发团队直观理解AI功能的实际效果及表现，而不是仅凭书面描述推断系统行为。其核心原因在于AI大模型的黑盒特性，技术上难以事先明确定义其决策过程，可能导致系统功能或业务流程出现非预期的变化。
@@ -239,7 +303,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+            <p>&copy; 2025 汪雨星 · AI 产品经理作品集</p>
         </div>
     </footer>
 

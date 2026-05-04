@@ -19,8 +19,7 @@
             <div class="nav-links">
                 <a href="index.html">首页</a>
                 <a href="philosophy.html">产品理念</a>
-                <a href="case-study.html">落地案例</a>
-                <a href="blog-analysis.html">深度洞察</a>
+                <a href="index.html#portfolio">作品集</a>
             </div>
         </div>
     </nav>
@@ -29,19 +28,16 @@
         <!-- Hero Section -->
         <section class="section" style="padding-top: 120px; padding-bottom: 60px; text-align: center;">
             <div class="container">
-                <div class="fade-in">
-                    <div
-                        style="width: 80px; height: 80px; background: linear-gradient(135deg, #00f260 0%, #0575e6 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; box-shadow: 0 10px 30px rgba(5, 117, 230, 0.3);">
-                        <img src="assets/license-thumb.png" alt="Logo"
-                            style="width: 40px; height: 40px; filter: brightness(0) invert(1);">
+                <div class="fade-in tool-hero">
+                    <div class="tool-hero__icon"
+                        style="background: linear-gradient(135deg, #00f260 0%, #0575e6 100%);">
+                        <img src="assets/images/thumbs/license-thumb.png" alt="证照真伪验证工具图标">
                     </div>
-                    <h1
-                        style="font-size: 3rem; margin-bottom: 20px; background: linear-gradient(to right, #fff, #a5b4fc); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">
-                        证照真伪验证工具</h1>
-                    <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 40px;">
+                    <h1 class="tool-hero__title">证照真伪验证工具</h1>
+                    <p class="tool-hero__summary">
                         基于 Playwright 的自动化验证方案，让特种作业证照审核效率提升 10 倍。
                     </p>
-                    <div style="display: flex; gap: 15px; justify-content: center;">
+                    <div class="tool-badges">
                         <span class="badge">Python</span>
                         <span class="badge">Playwright</span>
                         <span class="badge">Automation</span>
@@ -53,7 +49,7 @@
         <!-- Main Content -->
         <section class="section" style="padding-top: 0;">
             <div class="container">
-                <div class="fade-in" style="max-width: 900px; margin: 0 auto;">
+                <div class="fade-in tool-panel content-shell">
 
                     <!-- Problem & Solution -->
                     <div class="grid grid-2" style="margin-bottom: 60px; gap: 40px;">
@@ -94,16 +90,15 @@
                     </div>
 
                     <!-- CTA -->
-                    <div class="card"
-                        style="text-align: center; padding: 50px; background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);">
+                    <div class="card tool-cta">
                         <h2 style="margin-bottom: 15px;">准备好提升效率了吗？</h2>
                         <p style="color: var(--text-secondary); margin-bottom: 30px;">访问 GitHub 仓库获取源码，开始您的自动化之旅。</p>
                         <a href="https://github.com/wyx-1998/playwright_yingjiguanlibu" target="_blank"
                             class="btn btn-primary" style="padding: 12px 30px; font-size: 1.1rem;">
                             <span style="margin-right: 8px;">GitHub</span> 获取项目源码 &rarr;
                         </a>
-                        <div style="margin-top: 20px;">
-                            <a href="index.html#work" class="btn btn-outline"
+                        <div class="return-link">
+                            <a href="index.html#portfolio" class="btn btn-outline"
                                 style="padding: 8px 20px; font-size: 0.9rem;">返回作品集</a>
                         </div>
                     </div>
@@ -115,7 +110,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+            <p>&copy; 2025 汪雨星 · AI 产品经理作品集</p>
         </div>
     </footer>
 

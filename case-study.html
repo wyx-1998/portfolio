@@ -17,23 +17,26 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">AI.PM</a>
-            <div class="nav-actions">
-                <div class="nav-links">
-                    <a href="index.html">首页</a>
-                    <a href="philosophy.html">产品理念</a>
-                    <a href="index.html#work" class="active">落地案例</a>
-                </div>
-                <div class="view-toggle">
-                    <button class="active" onclick="toggleView('visual')">
-                        <i class="ri-layout-masonry-line"></i> 图文模式
-                    </button>
-                    <button onclick="toggleView('text')">
-                        <i class="ri-file-text-line"></i> 纯文章模式
-                    </button>
-                </div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="philosophy.html">产品理念</a>
+                <a href="index.html#portfolio" class="active">作品集</a>
             </div>
         </div>
     </nav>
+
+    <div class="view-toggle-container">
+        <div class="container">
+            <div class="view-toggle">
+                <button class="active" onclick="toggleView('visual')">
+                    <i class="ri-layout-masonry-line"></i> 图文模式
+                </button>
+                <button onclick="toggleView('text')">
+                    <i class="ri-file-text-line"></i> 纯文章模式
+                </button>
+            </div>
+        </div>
+    </div>
 
     <main class="section">
         <div class="container">
@@ -45,8 +48,8 @@
                     <!-- Hero -->
                     <div class="visual-hero">
                         <i class="ri-shield-flash-line visual-hero-icon"></i>
-                        <h1 style="font-size: 3rem; margin-bottom: 20px;">安全培训试卷生成系统</h1>
-                        <p style="font-size: 1.2rem; color: var(--text-secondary);">AI 产品设计实战：从理论到落地的全过程解析</p>
+                        <h1 class="text-3xl mb-20">安全培训试卷生成系统</h1>
+                        <p class="text-xl text-secondary">AI 产品设计实战：从理论到落地的全过程解析</p>
                     </div>
 
                     <!-- Section 1: Design Philosophy Shift -->
@@ -55,16 +58,25 @@
                         <div class="comparison-grid">
                             <div class="comparison-card old">
                                 <h3><i class="ri-layout-grid-line"></i> 传统软件</h3>
-                                <p style="color: var(--text-secondary); margin-bottom: 20px;">设计功能框架</p>
+                                <p
+                                    style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">
+                                    Function Design</p>
                                 <ul>
                                     <li><i class="ri-checkbox-circle-line"></i> 关注功能逻辑完整性</li>
                                     <li><i class="ri-checkbox-circle-line"></i> 流程固定可预期</li>
                                     <li><i class="ri-checkbox-circle-line"></i> 仅负责功能实现</li>
                                 </ul>
                             </div>
+
+                            <div class="comparison-arrow">
+                                <i class="ri-arrow-right-double-line"></i>
+                            </div>
+
                             <div class="comparison-card new">
                                 <h3><i class="ri-brain-line"></i> AI 产品</h3>
-                                <p style="color: var(--text-secondary); margin-bottom: 20px;">设计智能结果</p>
+                                <p
+                                    style="color: var(--accent-blue); margin-bottom: 20px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">
+                                    Result Design</p>
                                 <ul>
                                     <li><i class="ri-question-line"></i> 关注结果满足真实需求</li>
                                     <li><i class="ri-question-line"></i> 持续优化与学习</li>
@@ -81,25 +93,25 @@
                             <div class="timeline-step">
                                 <div class="timeline-icon"><i class="ri-input-method-line"></i></div>
                                 <h4>1. 明确输入</h4>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary);">分层处理信息：<br>重要(私有) / 辅助 / 通用
+                                <p class="text-sm text-secondary">分层处理信息：<br>重要(私有) / 辅助 / 通用
                                 </p>
                             </div>
                             <div class="timeline-step">
                                 <div class="timeline-icon"><i class="ri-user-search-line"></i></div>
                                 <h4>2. 理解意图</h4>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary);">构建用户画像：<br>管理层 / 技术员 / 工人
+                                <p class="text-sm text-secondary">构建用户画像：<br>管理层 / 技术员 / 工人
                                 </p>
                             </div>
                             <div class="timeline-step">
                                 <div class="timeline-icon"><i class="ri-database-2-line"></i></div>
                                 <h4>3. 知识检索</h4>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary);">分级筛选内容：<br>生命攸关 / 安全关键 / 合规
+                                <p class="text-sm text-secondary">分级筛选内容：<br>生命攸关 / 安全关键 / 合规
                                 </p>
                             </div>
                             <div class="timeline-step">
                                 <div class="timeline-icon"><i class="ri-file-list-line"></i></div>
                                 <h4>4. 生成策略</h4>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary);">两步走策略：<br>先生成大纲 -> 再生成题目
+                                <p class="text-sm text-secondary">两步走策略：<br>先生成大纲 -> 再生成题目
                                 </p>
                             </div>
                         </div>
@@ -108,7 +120,7 @@
                     <!-- Section 3: MVP Architecture -->
                     <div class="visual-section">
                         <h2>MVP 技术架构</h2>
-                        <div class="grid grid-3" style="gap: 30px;">
+                        <div class="grid grid-3 gap-30">
                             <div class="feature-card">
                                 <i class="ri-chat-settings-line"></i>
                                 <h3>提示词工程</h3>
@@ -130,18 +142,18 @@
                     <!-- Section 4: Evaluation -->
                     <div class="visual-section">
                         <h2>系统性测评机制</h2>
-                        <div class="grid grid-3" style="gap: 30px;">
-                            <div class="feature-card" style="text-align: center; align-items: center;">
-                                <div style="font-size: 2rem; color: var(--accent-color); font-weight: bold;">99%</div>
-                                <p style="margin-top: 10px;">意图理解准确率</p>
+                        <div class="grid grid-3 gap-30">
+                            <div class="feature-card text-center items-center flex flex-col">
+                                <div class="text-3xl text-accent font-bold">99%</div>
+                                <p class="mt-10">意图理解准确率</p>
                             </div>
-                            <div class="feature-card" style="text-align: center; align-items: center;">
-                                <div style="font-size: 2rem; color: var(--accent-color); font-weight: bold;">90%</div>
-                                <p style="margin-top: 10px;">知识检索覆盖率</p>
+                            <div class="feature-card text-center items-center flex flex-col">
+                                <div class="text-3xl text-accent font-bold">90%</div>
+                                <p class="mt-10">知识检索覆盖率</p>
                             </div>
-                            <div class="feature-card" style="text-align: center; align-items: center;">
-                                <div style="font-size: 2rem; color: var(--accent-color); font-weight: bold;">Top</div>
-                                <p style="margin-top: 10px;">专家人工评测认可</p>
+                            <div class="feature-card text-center items-center flex flex-col">
+                                <div class="text-3xl text-accent font-bold">Top</div>
+                                <p class="mt-10">专家人工评测认可</p>
                             </div>
                         </div>
                     </div>
@@ -162,7 +174,7 @@
                     <h2>传统软件 vs AI产品：设计理念的根本差异</h2>
                     <p>在设计这个演示系统时，最大的感受就是AI产品和传统软件的设计思路完全不一样：</p>
 
-                    <div class="grid grid-2" style="margin: 30px 0;">
+                    <div class="grid grid-2 mb-30 mt-30">
                         <div class="card">
                             <h3>传统软件</h3>
                             <p><strong>设计功能框架</strong></p>
@@ -241,11 +253,6 @@
                         <li><strong>快速原型搭建</strong>：基于Dify低代码平台快速集成AI能力。</li>
                     </ol>
 
-                    <div style="margin: 30px 0; text-align: center;">
-                        <a href="http://129.211.26.59:20002/" target="_blank" class="btn btn-primary"
-                            style="font-size: 0.9rem; padding: 8px 20px;">👉 在线体验 Demo</a>
-                    </div>
-
                     <h2>建立系统性测评机制</h2>
                     <p>我们建立了一套完整的测评机制，包括：</p>
                     <ul>
@@ -289,14 +296,9 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+            <p>&copy; 2025 汪雨星 · AI 产品经理作品集</p>
         </div>
     </footer>
-
-    <!-- Floating Action Button -->
-    <a href="http://129.211.26.59:20002/" target="_blank" class="fab-btn">
-        <i class="ri-play-circle-line"></i> 试运行产品
-    </a>
 
     <script src="js/main.js"></script>
 </body>

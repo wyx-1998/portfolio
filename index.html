@@ -4,12 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI产品经理作品集</title>
+    <title>汪雨星 - AI产品经理 | 简历 & 作品集</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
         rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 
 <body>
@@ -19,119 +20,252 @@
             <div class="nav-links">
                 <a href="index.html" class="active">首页</a>
                 <a href="philosophy.html">产品理念</a>
-                <a href="#work">落地案例</a>
+                <a href="#portfolio">作品集</a>
             </div>
         </div>
     </nav>
 
     <main>
-        <!-- Hero Section -->
-        <section class="section hero">
-            <div class="container">
-                <div class="fade-in">
-                    <h3>AI 产品经理</h3>
-                    <h1>从确定性 <br>到 <span style="color: var(--accent-blue)">不确定性</span></h1>
-                    <p style="max-width: 600px; margin-top: 20px;">
-                        探索从传统软件规则到 AI 概率驱动的范式转变。
-                        设计解决实际业务问题的智能系统。
-                    </p>
-                    <div style="margin-top: 40px;">
-                        <a href="philosophy.html" class="btn btn-primary">阅读产品理念</a>
-                        <a href="#work" class="btn btn-outline" style="margin-left: 20px;">查看作品</a>
+        <!-- Resume Hero Section -->
+        <section class="section" style="padding-top: 120px; padding-bottom: 60px;">
+            <div class="container fade-in">
+                <div class="resume-hero">
+                    <div class="resume-info">
+                        <h1>汪雨星</h1>
+                        <h2>AI 产品经理</h2>
+                        <div class="contact-list">
+                            <div><i class="ri-smartphone-line"></i> 17858262826</div>
+                            <div><i class="ri-mail-line"></i> wyx.8888@foxmail.com</div>
+                            <div><i class="ri-map-pin-line"></i> 杭州</div>
+                        </div>
+                        <div style="margin-top: 30px; display: flex; gap: 15px;">
+                            <a href="#portfolio" class="btn btn-primary">查看作品</a>
+                            <a href="resume.html" class="btn btn-outline" target="_blank">完整简历</a>
+                        </div>
+                    </div>
+                    <div class="resume-intro">
+                        <p>
+                            <strong>从确定性到不确定性。</strong><br>
+                            5年 AI 产品实战经验，主导工业、医疗、教育多领域产品从0到1构建。
+                            致力于探索 AI 概率驱动的范式转变，设计解决实际业务问题的智能系统。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Core Competencies Tags -->
+                <div class="skill-items" style="justify-content: center; margin-bottom: 60px;">
+                    <span class="skill-item">AI产品设计</span>
+                    <span class="skill-item">大模型应用</span>
+                    <span class="skill-item">工业AI</span>
+                    <span class="skill-item">B端产品</span>
+                    <span class="skill-item">Python数据分析</span>
+                    <span class="skill-item">跨部门协作</span>
+                </div>
+
+                <div class="resume-summary card">
+                    <div class="resume-summary__intro">
+                        <span class="section-kicker">简历摘要</span>
+                        <h3>先看这部分，就能快速判断我是否适合 AI 产品经理岗位</h3>
+                        <p>这里把完整简历里最关键的信息压缩成一屏，适合 HR 初筛，也适合作为面试前的快速回顾。</p>
+                    </div>
+                    <div class="resume-summary__grid">
+                        <div class="summary-card">
+                            <span class="summary-card__label">岗位方向</span>
+                            <h4>AI 产品经理 / B 端产品经理</h4>
+                            <p>偏 0-1、产业数字化和落地推进型岗位，适合需要同时理解业务、技术与交付过程的团队。</p>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-card__label">行业经验</span>
+                            <h4>工业、医疗、教育</h4>
+                            <p>做过工业安全与生产管理、互联网医疗平台、AI 教育产品，能较快进入复杂业务场景。</p>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-card__label">核心能力</span>
+                            <h4>需求判断、方案设计、推进落地</h4>
+                            <p>能把业务理解、AI 方案验证、原型设计和跨团队协作串成一条完整交付链路。</p>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-card__label">进一步了解</span>
+                            <h4>完整简历与在职项目</h4>
+                            <p>完整简历适合系统查看背景；在职项目页适合继续判断业务复杂度、产品设计范围和可落地程度。</p>
+                            <div class="summary-card__actions">
+                                <a href="resume.html" class="btn btn-outline" target="_blank">完整简历</a>
+                                <a href="safety-assistant.html" class="btn btn-primary">在职项目</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Work Experience (Timeline) -->
+        <section class="section" style="background: rgba(255,255,255,0.02);">
+            <div class="container fade-in">
+                <h2 style="margin-bottom: 50px; text-align: center;">工作经历</h2>
+                <div class="timeline">
 
-        <!-- Featured Work -->
-        <section id="work" class="section">
-            <div class="container">
-                <h2 class="fade-in" style="margin-bottom: 50px;">精选作品</h2>
+                    <!-- Xinyun -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022.03 - 至今</span>
+                            <h3>信云智联科技有限公司</h3>
+                            <h4>AI产品经理</h4>
+                            <p class="timeline-desc">负责工业AI产品的需求分析、产品设计和项目管理，深入生产一线挖掘AI应用场景。</p>
+                            <div class="timeline-tags">
+                                <span class="tag">AI预警系统</span>
+                                <span class="tag">大模型Agent平台</span>
+                                <span class="tag">数据驱动决策</span>
+                            </div>
+                        </div>
+                    </div>
 
-                <!-- Category 1: Agent-based Products (Core) -->
-                <div class="category-section fade-in" style="margin-bottom: 60px;">
+                    <!-- Huazhuo -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021.08 - 2022.03</span>
+                            <h3>杭州华卓信息科技有限公司</h3>
+                            <h4>医疗AI产品经理</h4>
+                            <p class="timeline-desc">互联网医院平台产品第一负责人，负责产品规划、功能设计和跨部门协调。</p>
+                            <div class="timeline-tags">
+                                <span class="tag">互联网医院</span>
+                                <span class="tag">多端产品体系</span>
+                                <span class="tag">AI算法优化</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Aliyun -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2020.08 - 2021.08</span>
+                            <h3>阿里云天池</h3>
+                            <h4>AI教育产品助理</h4>
+                            <p class="timeline-desc">负责AI教育产品的用户调研、需求分析和产品迭代，深入高校了解AI教学痛点。</p>
+                            <div class="timeline-tags">
+                                <span class="tag">用户调研</span>
+                                <span class="tag">商业化运营</span>
+                                <span class="tag">数字化教学</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section (Key Projects) -->
+        <section id="portfolio" class="section">
+            <div class="container fade-in">
+                <h2 style="margin-bottom: 50px; text-align: center;">代表项目与补充材料</h2>
+
+                <!-- Project 1: Safety System (Case Study) -->
+                <div class="category-section" style="margin-bottom: 60px;">
                     <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 30px;">
                         <span style="font-size: 1.5rem;">🤖</span>
-                        <h3 style="margin: 0; font-size: 1.8rem;">核心产品：Agent 智能体</h3>
+                        <h3 style="margin: 0; font-size: 1.5rem;">在职代表项目</h3>
                     </div>
-                    <!-- Safety System (Hero Card) -->
-                    <a href="case-study.html" class="card"
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                        这部分展示我在正式工作中主导或深度参与的 AI 产品项目。安全生产 AI 助手是主项目，教育培训试题生成作为其中一个场景展开，补充体现我的设计思考。
+                    </p>
+                    <div class="project-family">
+                        <a href="safety-assistant.html" class="card project-family__primary"
                         style="padding: 0; overflow: hidden; display: flex; flex-direction: row; min-height: 300px;">
-                        <div style="flex: 1; position: relative; overflow: hidden;">
-                            <img src="assets/safety-thumb.png" alt="Safety System"
-                                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
-                        </div>
-                        <div
-                            style="flex: 1; padding: 40px; display: flex; flex-direction: column; justify-content: center;">
-                            <h3 style="margin-bottom: 15px; font-size: 1.5rem;">安全培训试卷生成系统</h3>
-                            <p
-                                style="font-size: 1rem; margin-bottom: 25px; line-height: 1.6; color: var(--text-secondary);">
-                                深度解析如何构建一个生成专业安全试卷的 AI 系统。
-                                涵盖"四门槛"机制和"三层"知识检索策略，解决传统题库更新慢、针对性差的痛点。
+                            <div style="flex: 1; position: relative; overflow: hidden;">
+                                <img src="assets/images/projects/safety-assistant-overview.png" alt="安全生产 AI 助手"
+                                    style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                            </div>
+                            <div
+                                style="flex: 1; padding: 40px; display: flex; flex-direction: column; justify-content: center;">
+                                <span class="project-family__eyebrow">主项目</span>
+                                <h3 style="margin-bottom: 15px; font-size: 1.5rem;">安全生产 AI 助手</h3>
+                                <p
+                                    style="font-size: 1rem; margin-bottom: 25px; line-height: 1.6; color: var(--text-secondary);">
+                                    <strong>两类能力 | 八大核心场景 | 安全管理闭环</strong><br>
+                                    从一线岗位辅助到管理分析，构建覆盖安全管理关键场景的 AI 方案，重点体现我对复杂工业场景的拆解、产品规划与落地推进能力。
+                                </p>
+                                <span style="color: var(--accent-blue); font-weight: 600;">查看项目全貌 &rarr;</span>
+                            </div>
+                        </a>
+
+                        <a href="case-study.html" class="card project-family__secondary">
+                            <div class="project-family__secondary-head">
+                                <span class="project-family__eyebrow">场景展开</span>
+                                <h4>教育培训试题生成</h4>
+                            </div>
+                            <p>
+                                从安全生产 AI 助手中单独拎出的培训场景文章，重点展开 AI 产品在输入设计、知识检索、生成约束和结果评估上的思考过程。
                             </p>
-                            <span style="color: var(--accent-blue); font-weight: 600;">阅读案例详情 &rarr;</span>
-                        </div>
-                    </a>
+                            <span class="project-family__link">阅读原文章 &rarr;</span>
+                        </a>
+                    </div>
                 </div>
 
-                <!-- Category 2: Vibe Coding Products -->
-                <div class="category-section fade-in" style="margin-bottom: 60px;">
+                <!-- Project 2: Independent Tools -->
+                <div class="category-section" style="margin-bottom: 60px;">
                     <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 30px;">
                         <span style="font-size: 1.5rem;">⚡️</span>
-                        <h3 style="margin: 0; font-size: 1.8rem;">效率工具：基于 Vibe Coding 开发</h3>
+                        <h3 style="margin: 0; font-size: 1.5rem;">个人工具项目</h3>
                     </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                        这些项目主要来自业余时间的自驱实践，用来补充展示我的产品判断、动手能力和对 AI 工具化场景的兴趣，不与在职项目混放。
+                    </p>
                     <div class="grid grid-3">
                         <!-- License Verification -->
                         <a href="tool-license.html" class="card" style="padding: 25px;">
                             <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
-                                <img src="assets/license-thumb.png"
+                                <img src="assets/images/thumbs/license-thumb.png"
                                     style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;">
                                 <h4 style="margin: 0; font-size: 1.1rem;">证照真伪验证</h4>
                             </div>
                             <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
-                                基于 Playwright 的自动化工具，快速验证应急管理部特种作业证照真伪，大幅提升审核效率。
+                                自动化验证特种作业证照，大幅提升审核效率。
                             </p>
                         </a>
 
                         <!-- Flashbase -->
                         <a href="tool-flashbase.html" class="card" style="padding: 25px;">
                             <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
-                                <img src="assets/flashbase-thumb.png"
+                                <img src="assets/images/thumbs/flashbase-thumb.png"
                                     style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;">
                                 <h4 style="margin: 0; font-size: 1.1rem;">Flashbase</h4>
                             </div>
                             <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
-                                极速知识库构建工具。一键将剪切板内容导入 FastGPT，实现个人知识的快速沉淀与检索。
+                                极速知识库构建工具，打通剪切板与 FastGPT。
                             </p>
                         </a>
 
                         <!-- QR Editor -->
                         <a href="tool-qr.html" class="card" style="padding: 25px;">
                             <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
-                                <img src="assets/qr-thumb.png"
+                                <img src="assets/images/thumbs/qr-thumb.png"
                                     style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;">
-                                <h4 style="margin: 0; font-size: 1.1rem;">二维码自定义编辑</h4>
+                                <h4 style="margin: 0; font-size: 1.1rem;">二维码自定义</h4>
                             </div>
                             <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
-                                高度可定制的二维码生成器。支持嵌入 Logo、调整颜色与样式，满足个性化推广需求。
+                                高度可定制的二维码生成器，支持批量导出。
                             </p>
                         </a>
                     </div>
                 </div>
 
-                <!-- Category 3: AI Content (Articles & Images) -->
-                <div class="category-section fade-in">
+                <!-- Project 3: Content & Methodology -->
+                <div class="category-section">
                     <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 30px;">
-                        <span style="font-size: 1.5rem;">🎨</span>
-                        <h3 style="margin: 0; font-size: 1.8rem;">AI 内容创作：推文与画廊</h3>
+                        <span style="font-size: 1.5rem;">📚</span>
+                        <h3 style="margin: 0; font-size: 1.5rem;">文章与补充作品</h3>
                     </div>
-                    <div class="grid grid-2">
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                        如果希望进一步了解我的思考方式、表达能力和内容沉淀，可以看这部分补充材料。
+                    </p>
+                    <div class="grid grid-3 supplement-grid">
                         <!-- Article Card -->
                         <a href="blog-analysis.html" class="card"
                             style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                             <div style="height: 200px; overflow: hidden; position: relative;">
-                                <img src="assets/analysis-thumb.png" alt="Analysis Methodology"
+                                <img src="assets/images/thumbs/analysis-thumb.png" alt="Analysis Methodology"
                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
                                 <div
                                     style="position: absolute; top: 15px; left: 15px; background: rgba(0,0,0,0.7); padding: 5px 12px; border-radius: 15px; font-size: 0.8rem; color: var(--accent-purple);">
@@ -142,10 +276,8 @@
                                 <h3 style="margin-bottom: 10px; font-size: 1.2rem;">可复用的团队经验沉淀</h3>
                                 <p
                                     style="font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6; color: var(--text-secondary);">
-                                    将隐性经验转化为显性方法论。沉淀了一套"三层分析法"，帮助团队统一语言，提升 AI 产品落地的协作效率。
+                                    沉淀了一套"三层分析法"，帮助团队统一语言，提升 AI 产品落地的协作效率。
                                 </p>
-                                <span style="color: var(--accent-purple); font-weight: 600; font-size: 0.9rem;">阅读全文
-                                    &rarr;</span>
                             </div>
                         </a>
 
@@ -153,7 +285,7 @@
                         <a href="doraemon.html" class="card"
                             style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                             <div style="height: 200px; overflow: hidden; position: relative;">
-                                <img src="assets/哆啦A梦的工厂安全标准化大作战_01.png" alt="Doraemon Factory"
+                                <img src="assets/images/gallery/doraemon/哆啦A梦的工厂安全标准化大作战_01.png" alt="Doraemon Factory"
                                     style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
                                 <div
                                     style="position: absolute; top: 15px; left: 15px; background: rgba(0,0,0,0.7); padding: 5px 12px; border-radius: 15px; font-size: 0.8rem; color: var(--accent-blue);">
@@ -164,10 +296,65 @@
                                 <h3 style="margin-bottom: 10px; font-size: 1.2rem;">哆啦A梦的工厂安全大作战</h3>
                                 <p
                                     style="font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6; color: var(--text-secondary);">
-                                    利用 AI 生成图片集，生动展示工厂安全标准化流程。通过哆啦A梦的趣味视角，让安全教育不再枯燥。
+                                    利用 AI 生成图片集，生动展示工厂安全标准化流程。
                                 </p>
-                                <span style="color: var(--accent-blue); font-weight: 600; font-size: 0.9rem;">查看图片集
-                                    &rarr;</span>
+                            </div>
+                        </a>
+
+                        <a href="https://weixin.qq.com/sph/AM9aZmXgh1" target="_blank" rel="noreferrer" class="card"
+                            style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                            <div style="height: 200px; overflow: hidden; position: relative;">
+                                <img src="assets/images/thumbs/video-cover-1.jpg" alt="守护柔软生命的铠甲旅程"
+                                    style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div
+                                    style="position: absolute; top: 15px; left: 15px; background: rgba(0,0,0,0.7); padding: 5px 12px; border-radius: 15px; font-size: 0.8rem; color: #ffd27d;">
+                                    🎬 视频作品
+                                </div>
+                            </div>
+                            <div style="padding: 25px;">
+                                <h3 style="margin-bottom: 10px; font-size: 1.2rem;">守护柔软生命的铠甲旅程</h3>
+                                <p
+                                    style="font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6; color: var(--text-secondary);">
+                                    以安全生产主题进行视觉化表达的视频作品，补充体现内容策划与 AI 创意转译能力。
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="https://weixin.qq.com/sph/AePzaiITJX" target="_blank" rel="noreferrer" class="card"
+                            style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                            <div style="height: 200px; overflow: hidden; position: relative;">
+                                <img src="assets/images/thumbs/video-cover-2.jpg" alt="LOCKOUT / TAGOUT"
+                                    style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div
+                                    style="position: absolute; top: 15px; left: 15px; background: rgba(0,0,0,0.7); padding: 5px 12px; border-radius: 15px; font-size: 0.8rem; color: #9fd3ff;">
+                                    🎬 视频作品
+                                </div>
+                            </div>
+                            <div style="padding: 25px;">
+                                <h3 style="margin-bottom: 10px; font-size: 1.2rem;">LOCKOUT / TAGOUT</h3>
+                                <p
+                                    style="font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6; color: var(--text-secondary);">
+                                    围绕安全场景制作的短视频内容，补充体现我在表达形式与传播触达上的延展能力。
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="safety-album.html" class="card"
+                            style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                            <div style="height: 200px; overflow: hidden; position: relative;">
+                                <img src="assets/images/thumbs/safety-guide-thumb.png" alt="完整画册"
+                                    style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                                <div
+                                    style="position: absolute; top: 15px; left: 15px; background: rgba(0,0,0,0.7); padding: 5px 12px; border-radius: 15px; font-size: 0.8rem; color: #d6f1c8;">
+                                    📘 完整画册
+                                </div>
+                            </div>
+                            <div style="padding: 25px;">
+                                <h3 style="margin-bottom: 10px; font-size: 1.2rem;">安全视觉画册合集</h3>
+                                <p
+                                    style="font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6; color: var(--text-secondary);">
+                                    收录“克苏鲁的危险作业”与“安全指南·日系清新风格”两套完整画册，适合集中查看内容质量与风格延展。
+                                </p>
                             </div>
                         </a>
                     </div>
@@ -175,11 +362,130 @@
 
             </div>
         </section>
+
+        <!-- Skills & Education -->
+        <section class="section" style="background: rgba(255,255,255,0.02);">
+            <div class="container fade-in">
+                <div class="grid grid-2" style="gap: 60px;">
+
+                    <!-- Skills -->
+                    <div>
+                        <h2 style="margin-bottom: 30px;">核心技能</h2>
+                        <div class="skill-group" style="margin-bottom: 30px;">
+                            <h4>AI产品技能</h4>
+                            <div class="skill-items">
+                                <span class="skill-item">需求分析</span>
+                                <span class="skill-item">产品设计</span>
+                                <span class="skill-item">敏捷项目管理</span>
+                                <span class="skill-item">A/B测试</span>
+                                <span class="skill-item">数据分析</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <h4>AI技术栈</h4>
+                            <div class="skill-items">
+                                <span class="skill-item">Python</span>
+                                <span class="skill-item">SQL</span>
+                                <span class="skill-item">GPT/Claude API</span>
+                                <span class="skill-item">Prompt Engineering</span>
+                                <span class="skill-item">Coze/Dify</span>
+                                <span class="skill-item">RAG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education & Advantages -->
+                    <div>
+                        <h2 style="margin-bottom: 30px;">教育 & 优势</h2>
+                        <div class="card" style="padding: 25px; margin-bottom: 30px;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 5px;">台州学院</h3>
+                            <p style="color: var(--accent-blue); margin-bottom: 5px;">计算机科学与技术 | 本科</p>
+                            <p
+                                style="font-family: 'Fira Code', monospace; font-size: 0.9rem; color: var(--text-secondary);">
+                                2016 - 2020</p>
+                            <p style="font-size: 0.9rem; margin-top: 10px; color: var(--text-secondary);">
+                                专业成绩排名前10%，具备扎实计算机基础。</p>
+                        </div>
+
+                        <div class="grid grid-2" style="gap: 15px;">
+                            <div class="card" style="padding: 15px;">
+                                <h4 style="color: var(--accent-purple); font-size: 1rem; margin-bottom: 5px;">快速学习</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary);">短时间掌握复杂业务与新技术。</p>
+                            </div>
+                            <div class="card" style="padding: 15px;">
+                                <h4 style="color: var(--accent-blue); font-size: 1rem; margin-bottom: 5px;">技术落地</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary);">计算机背景+AI实战，评估可行性。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section content-proof-section">
+            <div class="container fade-in">
+                <div class="content-proof">
+                    <div class="content-proof__intro">
+                        <span class="section-kicker">补充经历</span>
+                        <h2>公众号运营</h2>
+                        <p>
+                            围绕安全生产场景，持续以 AI 为基础输出高质量图文内容，完成了从选题、生产到用户转化的持续运营。
+                            这部分主要补充体现垂直领域理解、内容表达能力，以及将 AI 能力转成实际用户价值的能力。
+                        </p>
+                    </div>
+                    <div class="content-proof__side">
+                        <div class="content-proof__metrics">
+                            <div class="content-proof__metric">
+                                <span class="content-proof__value">6k+</span>
+                                <span class="content-proof__label">公众号粉丝</span>
+                            </div>
+                            <div class="content-proof__metric">
+                                <span class="content-proof__value">安全生产</span>
+                                <span class="content-proof__label">垂直内容切入点</span>
+                            </div>
+                            <div class="content-proof__metric">
+                                <span class="content-proof__value">AI 图文</span>
+                                <span class="content-proof__label">持续高质量输出</span>
+                            </div>
+                            <div class="content-proof__metric">
+                                <span class="content-proof__value">170+</span>
+                                <span class="content-proof__label">付费用户转化</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-proof__qr card">
+                        <div class="content-proof__qr-image">
+                            <img src="assets/images/social/wechat-qr.jpg" alt="公众号二维码">
+                        </div>
+                        <div class="content-proof__qr-copy">
+                            <h3>公众号二维码</h3>
+                            <p>可直接扫码查看内容方向与过往图文输出。</p>
+                        </div>
+                    </div>
+                    <div class="content-proof__details">
+                        <div class="content-proof__detail">
+                            <h3>内容方向</h3>
+                            <p>聚焦安全生产相关知识、培训与管理场景，长期沉淀垂直用户关注的问题与表达方式。</p>
+                        </div>
+                        <div class="content-proof__detail">
+                            <h3>运营方式</h3>
+                            <p>以 AI 辅助选题、图文生成和内容打磨，提升单篇内容的生产效率与稳定质量。</p>
+                        </div>
+                        <div class="content-proof__detail">
+                            <h3>结果体现</h3>
+                            <p>形成稳定粉丝积累与付费转化，验证了内容产品化和用户需求判断的能力。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 AI 产品经理作品集-小伢儿. Built with Intelligence.</p>
+            <p>&copy; 2025 汪雨星 · AI 产品经理作品集</p>
         </div>
     </footer>
 
